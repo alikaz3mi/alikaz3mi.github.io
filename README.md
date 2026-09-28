@@ -43,8 +43,8 @@ The engineering record behind the research — model development, evaluation, an
 ### [ParsChat — LLM agent platform](https://chat.parstechai.com)
 Graph-based LLM agent system (LangGraph) handling 20,000+ daily messages; structured QWEN vs. OSS/API model evaluation deployed via vLLM; zero-hallucination processing of knowledge bases up to 10M characters; per-user inference cost cut 96% ($2.50 → $0.10).
 
-### AshenasAI / DastYar — Deep learning at scale
-Fine-tuned face-recognition models on **49M+ images to 99.97% accuracy** (NVIDIA A6000); optimized for real-time CPU and edge (Jetson) inference; reduced OCR word-error rate from 20% to 3%.
+### DastYar — Video analytics and OCR
+Optimized video-analytics models (GPU latency 200 → 40 ms, ≈1,000 fps) for real-time CPU and edge (Jetson) inference; reduced OCR word-error rate from 20% to 3%.
 
 ### [DIPAL — Drone photogrammetry backend](https://sensifai.com)
 AWS backend automating SfM/MVS pipelines for an open-source photogrammetry toolkit (Sensifai BV, SPADE Open Call #2).

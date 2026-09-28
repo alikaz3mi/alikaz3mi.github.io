@@ -19,7 +19,7 @@ For the longer version, see my [**Research Statement**](/research/).
 
 ### Mind2Text — EEG decoding with LLMs
 
-Symbolic tokenization of EEG signals with LoRA-fine-tuned LLMs for cognitive-state classification. **78.2% accuracy**, outperforming CNN and SVM baselines. An active research line I want to extend in a PhD. [Code on GitHub](https://github.com/alikaz3mi/mind2text).
+Symbolic tokenization of EEG signals with LoRA-fine-tuned LLMs for cognitive-state classification. A preliminary within-subject pilot reached **78.2% accuracy** over CNN and SVM baselines; the result is not yet reproduced in the public repository, and a cross-subject evaluation is in progress. An active research line I want to extend in a PhD. [Code on GitHub](https://github.com/alikaz3mi/mind2text).
 
 ### M.Sc. Thesis — Diffusion-tensor modeling of brain development
 
@@ -33,9 +33,9 @@ The engineering record behind the research — model development, evaluation, an
 
 Graph-based LLM agent system (LangGraph) handling 20,000+ daily messages; structured QWEN vs. OSS/API model evaluation deployed via vLLM; zero-hallucination processing of knowledge bases up to 10M characters; per-user inference cost cut 96% ($2.50 → $0.10). [Live](https://chat.parstechai.com).
 
-### AshenasAI / DastYar — Deep learning at scale
+### DastYar — Video analytics and OCR
 
-Fine-tuned face-recognition models on **49M+ images to 99.97% accuracy** (NVIDIA A6000); optimized for real-time CPU and edge (Jetson) inference; reduced OCR word-error rate from 20% to 3%.
+Optimized video-analytics models (GPU latency 200 → 40 ms, ≈1,000 fps) for real-time CPU and edge (Jetson) inference; reduced OCR word-error rate from 20% to 3%.
 
 ### DIPAL — Drone photogrammetry backend
 

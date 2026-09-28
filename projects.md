@@ -16,7 +16,7 @@ My work spans research in neural decoding and medical imaging and a body of appl
 
 **Question**: Can large language models, with symbolic tokenization of neural signals, decode cognitive states from EEG better than conventional models?
 **Methods**: Python, PyTorch, Transformers (Hugging Face), LoRA fine-tuning, Pydantic, FastAPI, Docker.
-**Result**: **78.2% accuracy with an LLM (LoRA)**, outperforming CNN and SVM baselines — evidence that transformer models transfer to brain-signal classification. An active line of work I want to extend in a PhD.
+**Result (preliminary)**: a within-subject pilot reached **78.2% accuracy with an LLM (LoRA)** over CNN and SVM baselines. This is a pilot number, not yet reproduced in the public repository; a cross-subject (leave-subjects-out) re-run is in progress. An active line of work I want to extend in a PhD.
 
 ---
 
@@ -42,9 +42,9 @@ These production projects are where I built the experimental and infrastructure 
 
 ### DastYar — Video analytics
 
-**Objective**: Versatile video-analytics product for GPU and CPU servers, integrating face recognition, people counting, and license-plate recognition.
+**Objective**: Versatile video-analytics product for GPU and CPU servers, including people counting and license-plate recognition for parking lots.
 **Technologies**: Python, GStreamer, PostgreSQL, Django, Vue.js, TensorRT, YOLO, Docker.
-**Outcome**: GPU latency 200 → 40 ms, ≈1,000 fps; face-recognition model fine-tuned on 49M+ images to 99.97% accuracy.
+**Outcome**: GPU latency 200 → 40 ms, ≈1,000 fps; lightweight YOLO detector at 84% mAP (~1 ms with TensorRT).
 
 ---
 
@@ -72,7 +72,7 @@ These production projects are where I built the experimental and infrastructure 
 **Role**: ML/MLOps Engineer (Sensifai BV, Feb 2022 – Jul 2022).
 **Objective**: Real-time in-cabin driver monitoring recognizing gestures and driver activity for automotive-grade edge hardware.
 **Technologies**: Python, MobileNetV3, PyTorch, TensorRT, Edge MLOps, Docker.
-**Outcome**: Curated 350,000+ annotated RGB frames across day/night/glare/overcast; trained models recognizing 22 gestures and 20 driver-activity classes; end-to-end MLOps pipeline for versioning, evaluation, and on-device deployment.
+**Outcome**: Curated 350,000+ annotated RGB frames across day/night/glare/overcast; trained models recognizing 22 gestures and 20 driver-activity classes, with the action-recognition model trained on 4 NVIDIA A6000 GPUs; end-to-end MLOps pipeline for versioning, evaluation, and on-device deployment.
 
 <figure class="shot" markdown="0">
   <a href="https://sensifai.com/en/portfolio/sensigesture" target="_blank" rel="noopener">
@@ -86,14 +86,6 @@ These production projects are where I built the experimental and infrastructure 
 
 ---
 
-### AshenasAI — eKYC service
-
-**Objective**: AI-driven electronic Know-Your-Customer service: 3D video face verification, signature verification, liveness detection.
-**Technologies**: Python, gRPC, FastAPI, Docker, Redis, Celery.
-**Outcome**: Five verification modules in 20 seconds end-to-end; face-recognition models fine-tuned on 49M images to 99.97% accuracy.
-
----
-
 ### [Jira Telegram Bot](https://github.com/alikaz3mi/jira-telegram-bot)
 
 **Objective**: Telegram bot to manage Jira tasks directly, without the Jira interface.
@@ -104,7 +96,7 @@ These production projects are where I built the experimental and infrastructure 
 
 ### License Plate Recognition (Edge AI)
 
-**Objective**: Efficient license-plate recognition for real-time processing on edge devices.
+**Objective**: Efficient license-plate recognition for parking lots, running in real time on edge devices.
 **Technologies**: TensorRT, Python, Docker, Jetson Nano, Jetson NX.
 **Outcome**: Latency 300 → 25 ms at 95% accuracy; deployed on Jetson Nano (3–5 FPS) and NX (8–12 FPS).
 

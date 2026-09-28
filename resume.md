@@ -57,7 +57,7 @@ Researcher at the intersection of biomedical engineering, computational neurosci
 ### ParsTech AI — Product Tech Lead
 *Mashhad, Iran | Jul 2020 – Present*
 
-**ParsChat — LLM agent platform** *(Nov 2022 – Present)*
+**ParsChat — LLM agent platform** *(Nov 2023 – Present)*
 - Built and evaluated a graph-based LLM agent system (LangGraph) with intent routing and state management, enabling reliable, **zero-hallucination** processing of knowledge bases up to **10 million characters**.
 - Ran a structured model-selection study (QWEN vs. competing OSS/API models) across accuracy, latency, and cost; deployed via **vLLM on RTX 5090** at **60 messages/min**, and maintained an evaluation harness tracking quality regressions across model versions.
 - Reduced per-user inference setup cost by **96%** ($2.50 → $0.10) — a measured efficiency result, not an estimate.
@@ -68,9 +68,6 @@ Researcher at the intersection of biomedical engineering, computational neurosci
 **MLOps & experimental infrastructure**
 - Architected Infrastructure-as-Code workflows (GitLab CI/CD, Ansible) to provision GPU clusters, cutting environment setup from days to hours.
 - Migrated to containerized AWS EC2 microservices with SQS queuing (99.9% uptime) and Prometheus/Grafana/CloudWatch monitoring for model drift and latency.
-
-**AshenasAI (eKYC & biometrics)** *(Feb 2023 – Jul 2023)*
-- Developed and evaluated a 5-module biometric pipeline (liveness detection, 3D face verification, OCR, matching); **fine-tuned face-recognition models on 49M images** (NVIDIA A6000) to **99.97% accuracy**, then optimized for real-time CPU inference (20 s end-to-end).
 
 **DastYar — AI Tech Lead** *(Aug 2021 – Oct 2022)* and **ML Engineer** *(Jul 2020 – Jul 2021)*
 - Optimized video-analytics models (GPU latency 200 → 40 ms, ≈1,000 fps); trained a lightweight YOLO detector (84% mAP, ~1 ms TensorRT).
@@ -84,6 +81,7 @@ Researcher at the intersection of biomedical engineering, computational neurosci
 
 **SensiGesture** *(Automotive in-cabin AI, Feb 2022 – Jul 2022)*
 - Curated a **350,000+ frame** annotated dataset across day/night/glare/overcast conditions; trained MobileNetV3 models recognizing **22 gestures and 20 driver-activity classes** for real-time edge inference, with a full data-versioning and evaluation pipeline.
+- Trained the action-recognition model with multi-GPU training on **4 NVIDIA A6000 GPUs**.
 
 ---
 
