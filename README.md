@@ -32,7 +32,7 @@ For the longer version, see my [**Research Statement**](/research/).
 Symbolic tokenization of EEG signals + LoRA-fine-tuned LLMs for cognitive-state classification. **78.2% accuracy**, outperforming CNN and SVM baselines. An active research line I want to extend in a PhD.
 
 ### M.Sc. Thesis — Diffusion-tensor modeling of brain development
-*Modeling of Human Brain Perisylvian Pathways Development with Diffusion Tensor Imaging.* Characterized microstructural development of neonatal language pathways; manuscript in preparation (Kazemi, Abrishami Moghaddam, Namiranian).
+*Modeling of Human Brain Perisylvian Pathways Development with Diffusion Tensor Imaging.* Characterized microstructural development of neonatal language pathways; published as a bioRxiv preprint (Kazemi, Namiranian, Abrishami Moghaddam, 2026, [doi:10.64898/2026.11.23.767641](https://doi.org/10.64898/2026.11.23.767641)).
 
 ---
 
@@ -55,7 +55,7 @@ See the full list on the [Research & Projects page](/projects/).
 
 ## What I bring to a research group
 
-- A research record: M.Sc. thesis in computational neuroscience, a manuscript in preparation, and an independent EEG-decoding project.
+- A research record: M.Sc. thesis in computational neuroscience, a bioRxiv preprint from it, and an independent EEG-decoding project.
 - The ability to **build the experimental infrastructure others publish on** — training pipelines, evaluation harnesses, model serving.
 - Depth in PyTorch/TensorFlow, transformers, LoRA, RAG, and the full MLOps stack, with reproducible, test-driven code.
 - TOEFL iBT 105/120; comfortable working and publishing in English.

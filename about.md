@@ -21,7 +21,7 @@ Engineering taught me to run controlled experiments and to build the infrastruct
 
 ### What I bring
 
-- A research record: an M.Sc. thesis on **diffusion-tensor modeling of perisylvian language-pathway development in term neonates**, a manuscript in preparation, and an independent research project (Mind2Text) on EEG decoding with LLMs.
+- A research record: an M.Sc. thesis on **diffusion-tensor modeling of perisylvian language-pathway development in term neonates**, a [bioRxiv preprint](https://doi.org/10.64898/2026.11.23.767641) from that thesis, and an independent research project (Mind2Text) on EEG decoding with LLMs.
 - The ability to **build the experimental infrastructure others publish on** — training pipelines, evaluation harnesses, and serving systems. In industry I architected RAG and LLM pipelines, cut per-user inference cost by 96% ($2.50 → $0.10), and reduced an OCR word-error rate from 20% to 3%.
 - Working depth in PyTorch/TensorFlow, transformers and LoRA, and the full MLOps stack (Docker, Kubernetes, model serving), plus a habit of test-driven, reproducible code.
 - **TOEFL iBT: 105/120.**

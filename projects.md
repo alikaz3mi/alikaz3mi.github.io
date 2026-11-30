@@ -24,7 +24,7 @@ My work spans research in neural decoding and medical imaging and a body of appl
 
 **Question**: How do perisylvian white-matter language pathways develop in term neonates, as seen through diffusion tensor imaging (DTI)?
 **Methods**: Diffusion-tensor analysis, microstructural metrics, medical-image processing.
-**Result**: Characterized microstructural development of language pathways; basis of a manuscript in preparation (*Microstructural Analysis of Language Pathways' Development in Term Neonates*). GPA 18.04/20.
+**Result**: Characterized microstructural development of language pathways; published as a bioRxiv preprint (*Microstructural Analysis of Language Pathways' Development in Term Neonates*, [doi:10.64898/2026.11.23.767641](https://doi.org/10.64898/2026.11.23.767641)). GPA 18.04/20.
 
 ---
 

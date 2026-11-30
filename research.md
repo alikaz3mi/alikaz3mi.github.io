@@ -34,7 +34,7 @@ I run controlled experiments and I do not make claims I can't back with a number
 
 ## On publications
 
-My published record is still short: a manuscript in preparation from my M.Sc. work and a paper I am actively writing, plus the open Mind2Text project. I treat that as the next thing to fix, not something to hide. The point of a PhD, for me, is to convert the research I can clearly do into work that is reviewed and published — and I am already moving on it.
+My published record is still short: a [bioRxiv preprint](https://doi.org/10.64898/2026.11.23.767641) of my M.Sc. work (Nov. 2026), plus the open Mind2Text project. I treat that as the next thing to fix, not something to hide. The point of a PhD, for me, is to convert the research I can clearly do into work that is reviewed and published — and I am already moving on it.
 
 ---
 

@@ -35,7 +35,7 @@ Researcher at the intersection of biomedical engineering, computational neurosci
 
 ## Publications & Research
 
-- **Kazemi, A.**, Abrishami Moghaddam, H., Namiranian, R. *Microstructural Analysis of Language Pathways' Development in Term Neonates.* (Manuscript in preparation.)
+- **Kazemi, A.**, Namiranian, R., Abrishami Moghaddam, H. *Microstructural Analysis of Language Pathways' Development in Term Neonates.* bioRxiv preprint, Nov. 2026. [doi:10.64898/2026.11.23.767641](https://doi.org/10.64898/2026.11.23.767641)
 - **Mind2Text** — independent research project: EEG signal classification with large language models using symbolic tokenization and LoRA fine-tuning. Achieved **78.2% accuracy** and beat CNN and SVM baselines, which is evidence that transformer models transfer to cognitive-state decoding. [Code](https://github.com/alikaz3mi/mind2text).
 
 ---
