@@ -7,7 +7,7 @@ permalink: /resume/
 # Ali Kazemi
 **Researcher in Biomedical AI, Computational Neuroscience & Data Science — seeking a funded PhD**
 📍 Mashhad, Iran | 📧 [alikazemi@ieee.org](mailto:alikazemi@ieee.org) | 📱 (+98) 915-239-0307
-🔗 [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) | [GitHub](https://github.com/alikaz3mi) | [Research Statement](/research/)
+🔗 [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) | [GitHub](https://github.com/alikaz3mi) | [ORCID](https://orcid.org/0009-0009-4459-9477) | [Research Statement](/research/)
 
 ---
 
@@ -36,7 +36,7 @@ Researcher at the intersection of biomedical engineering, computational neurosci
 ## Publications & Research
 
 - **Kazemi, A.**, Namiranian, R., Abrishami Moghaddam, H. *Microstructural Analysis of Language Pathways' Development in Term Neonates.* bioRxiv preprint, Nov. 2026. [doi:10.64898/2026.11.23.767641](https://doi.org/10.64898/2026.11.23.767641)
-- **Mind2Text** — independent research project: EEG signal classification with large language models using symbolic tokenization and LoRA fine-tuning. Achieved **78.2% accuracy** and beat CNN and SVM baselines, which is evidence that transformer models transfer to cognitive-state decoding. [Code](https://github.com/alikaz3mi/mind2text).
+- **Mind2Text** — independent research project: EEG signal classification with large language models using symbolic tokenization and LoRA fine-tuning. Evaluated with leave-subjects-out validation, under which it performs close to CNN and SVM baselines. [Code](https://github.com/alikaz3mi/mind2text).
 
 ---
 

@@ -14,7 +14,7 @@ news:
     text: "Wrapped a 6-month research-engineering engagement with **Sensifai BV** (EU SPADE Open Call #2): an AWS backend automating SfM/MVS photogrammetry pipelines."
   - date: "2026-01"
     label: "Mind2Text"
-    text: "Released **Mind2Text** — EEG decoding with LoRA-fine-tuned LLMs and symbolic tokenization, reaching **78.2%** accuracy over CNN/SVM baselines."
+    text: "Released **Mind2Text**, EEG decoding with LoRA-fine-tuned LLMs and symbolic tokenization, evaluated with leave-subjects-out validation against CNN and SVM baselines."
   - date: "2023-02"
     label: "M.Sc."
     text: "Completed the **M.Sc. in Biomedical Engineering** (KNTU, GPA 18.04/20) with a diffusion-tensor thesis on neonatal brain development."

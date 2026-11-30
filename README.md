@@ -5,7 +5,7 @@
 
 📍 Mashhad, Iran · 📧 [alikazemi@ieee.org](mailto:alikazemi@ieee.org) · 📱 (+98) 915-239-0307
 
-🔗 [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) · [GitHub](https://github.com/alikaz3mi) · [CV](/resume/) · [Research Statement](/research/)
+🔗 [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) · [GitHub](https://github.com/alikaz3mi) · [ORCID](https://orcid.org/0009-0009-4459-9477) · [CV](/resume/) · [Research Statement](/research/)
 
 ---
 
@@ -29,7 +29,7 @@ For the longer version, see my [**Research Statement**](/research/).
 ## Research
 
 ### [Mind2Text — EEG decoding with LLMs](https://github.com/alikaz3mi/mind2text)
-Symbolic tokenization of EEG signals + LoRA-fine-tuned LLMs for cognitive-state classification. **78.2% accuracy**, outperforming CNN and SVM baselines. An active research line I want to extend in a PhD.
+Symbolic tokenization of EEG signals + LoRA-fine-tuned LLMs for cognitive-state classification. Under leave-subjects-out validation it performs close to CNN and SVM baselines. An active research line I want to extend in a PhD.
 
 ### M.Sc. Thesis — Diffusion-tensor modeling of brain development
 *Modeling of Human Brain Perisylvian Pathways Development with Diffusion Tensor Imaging.* Characterized microstructural development of neonatal language pathways; published as a bioRxiv preprint (Kazemi, Namiranian, Abrishami Moghaddam, 2026, [doi:10.64898/2026.11.23.767641](https://doi.org/10.64898/2026.11.23.767641)).
@@ -64,4 +64,4 @@ See the full list on the [Research & Projects page](/projects/).
 
 ## Contact
 
-[Email](mailto:alikazemi@ieee.org) | [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) | [GitHub](https://github.com/alikaz3mi)
+[Email](mailto:alikazemi@ieee.org) | [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) | [GitHub](https://github.com/alikaz3mi) | [ORCID](https://orcid.org/0009-0009-4459-9477)

@@ -16,7 +16,7 @@ My work spans research in neural decoding and medical imaging and a body of appl
 
 **Question**: Can large language models, with symbolic tokenization of neural signals, decode cognitive states from EEG better than conventional models?
 **Methods**: Python, PyTorch, Transformers (Hugging Face), LoRA fine-tuning, Pydantic, FastAPI, Docker.
-**Result (preliminary)**: a within-subject pilot reached **78.2% accuracy with an LLM (LoRA)** over CNN and SVM baselines. This is a pilot number, not yet reproduced in the public repository; a cross-subject (leave-subjects-out) re-run is in progress. An active line of work I want to extend in a PhD.
+**Result**: an early within-subject figure was inflated by overlapping windows from the same recording on both sides of the split. Under leave-subjects-out validation the LLM performs close to the CNN and SVM baselines, and subject identity explains far more feature variance than the task. An active line of work I want to extend in a PhD.
 
 ---
 

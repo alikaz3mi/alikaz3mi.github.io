@@ -19,7 +19,7 @@ For the longer version, see my [**Research Statement**](/research/).
 
 ### Mind2Text — EEG decoding with LLMs
 
-Symbolic tokenization of EEG signals with LoRA-fine-tuned LLMs for cognitive-state classification. A preliminary within-subject pilot reached **78.2% accuracy** over CNN and SVM baselines; the result is not yet reproduced in the public repository, and a cross-subject evaluation is in progress. An active research line I want to extend in a PhD. [Code on GitHub](https://github.com/alikaz3mi/mind2text).
+Symbolic tokenization of EEG signals with LoRA-fine-tuned LLMs for cognitive-state classification. Under leave-subjects-out validation it performs close to CNN and SVM baselines; an earlier within-subject figure was inflated by data leakage. An active research line I want to extend in a PhD. [Code on GitHub](https://github.com/alikaz3mi/mind2text).
 
 ### M.Sc. Thesis — Diffusion-tensor modeling of brain development
 
@@ -52,4 +52,4 @@ See the full list on the [Research & Projects page](/projects/).
 
 ## Contact
 
-[Email](mailto:alikazemi@ieee.org) · [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) · [GitHub](https://github.com/alikaz3mi)
+[Email](mailto:alikazemi@ieee.org) · [LinkedIn](https://www.linkedin.com/in/ali-kazemi-199510/) · [GitHub](https://github.com/alikaz3mi) · [ORCID](https://orcid.org/0009-0009-4459-9477)
